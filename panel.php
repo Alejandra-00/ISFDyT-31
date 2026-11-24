@@ -182,7 +182,6 @@
                             <tr>
                                 <th>Carreras</th>
                                 <th>Editar</th>
-                                <!-- ❌ Eliminado el <th> que correspondía a Eliminar -->
                             </tr>
                         </thead>
                         <tbody id="tablaCarreras"></tbody>

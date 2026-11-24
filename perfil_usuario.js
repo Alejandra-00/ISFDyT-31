@@ -22,7 +22,7 @@ function obtenerDatosUsuario(idusuario) {
         if (datos && !datos.error) {
             datosUsuarioCache = datos;
 
-            const esVoluntario = (parseInt(datos.id_socio) === 2 || datos.nombre_carrera === 'Sin carrera' || datos.tipo_usuario === 'voluntario');
+           const esVoluntario = (parseInt(datos.id_socio) === 2 || datos.tipo_usuario === 'voluntario');
             const btnEditarCarrera = document.querySelector('form input[value="id_carrera"]')?.closest('form')?.querySelector('.editar-btn');
 
             if (btnEditarCarrera) {

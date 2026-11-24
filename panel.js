@@ -660,6 +660,8 @@ function cambiarTipoSocio(id, idSocio) {
         if (data.error) throw new Error(data.error);
         cargarAlumnos();
         cargarVoluntarios();
+        cargarInicio();      
+        cargarGraficos();  
     })
     .catch(err => console.error(err));
 }
