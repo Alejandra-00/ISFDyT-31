@@ -91,6 +91,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
     <title>Registrarse</title>
     <link rel="stylesheet" href="registrarse.css"> 
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link rel="icon" type="image/x-icon" href="iconos/logo.ico">
 </head> 
 <body> 
     <div class="EsquinaCirculo"></div>

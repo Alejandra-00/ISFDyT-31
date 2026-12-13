@@ -15,6 +15,8 @@
     $pagina_actual = basename($_SERVER['PHP_SELF']); // $_SERVER['PHP_SELF']: Devuelve la ruta completa del script que se está ejecutando. basename(): Se queda solo con la última parte, el nombre del archivo
 ?>
 
+<script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+<link rel="icon" type="image/x-icon" href="iconos/logo.ico">
 <link rel="stylesheet" href="nav.css">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <input type="hidden" id="usuario" value="<?php echo htmlspecialchars($_SESSION['id'] ?? ''); ?>">
